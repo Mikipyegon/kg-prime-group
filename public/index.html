@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="KG Prime Group Ltd — Agri-enterprise, digital services, and hospitality in Kuresoi & Nakuru. Contact: +254 702 729 048.">
+<meta property="og:title" content="KG PRIME GROUP LTD">
+<meta property="og:description" content="Integrated solutions across Kuresoi & Nakuru, including Mummy's Heritage Kitchen.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.webp">
+<title>KG PRIME GROUP LTD</title>
+<link rel="stylesheet" href="assets/kg-theme.css">
+
+<style>
+:root{
+  --green:#0B3D2E;
+  --gold:#C9A227;
+  --cream:#FFF8E7;
+  --ink:#1c2420;
+  --surface:#f4f7f5;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);line-height:1.55}
+
+/* Header & Navigation */
+header{
+  background:var(--green);
+  color:#fff;
+  padding:12px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:16px;
+  position:sticky;
+  top:0;
+  z-index:10;
+  border-bottom:2px solid var(--gold);
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:700;
+  color:#fff;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.brand img{
+  width:38px;
+  height:38px;
+  object-fit:cover;
+  border-radius:6px;
+  border:1px solid var(--gold);
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 14px;
+  align-items:center;
+}
+nav a{
+  color:#fff;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:700;
+  padding:7px 12px;
+  border-radius:6px;
+  border:1px solid rgba(201,162,39,0.5);
+  background:rgba(255,255,255,0.08);
+  white-space:nowrap;
+}
+nav a:hover{background:var(--gold);color:#0b1a14;border-color:var(--gold)}
+nav a.mhk-btn{background:var(--gold);color:#0b1a14;border-color:var(--gold)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(rgba(11,61,46,0.34),rgba(11,61,46,0.48)),url("assets/KG%20Prime%20HQ.jpg") center/cover no-repeat;
+  background-blend-mode:multiply;
+  background-color:rgba(11,61,46,0.35);
+  color:#fff;
+  padding:110px 20px;
+  text-align:center;
+  min-height:420px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-shadow:0 2px 10px rgba(0,0,0,0.65);
+  max-width:100%;
+  border-bottom:0;
+}
+.hero h1{font-size:36px;margin-bottom:10px}
+.hero p{max-width:660px;font-size:16px}
+.btn{
+  background:var(--gold);
+  color:#0b1a14;
+  padding:10px 16px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:700;
+  display:inline-block;
+  margin-top:14px;
+  text-shadow:none;
+}
+.btn:hover{filter:brightness(1.05)}
+
+/* Sections & Cards */
+section{
+  max-width:1040px;
+  margin:0 auto;
+  padding:40px 20px;
+  border-bottom:1px solid #e6dcc0;
+  scroll-margin-top:76px;
+}
+section h2{color:var(--green);margin-bottom:12px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:16px;
+}
+.card{
+  background:#fff;
+  border:1px solid #dfd3aa;
+  border-radius:10px;
+  padding:16px;
+  display:block;
+  color:inherit;
+  text-decoration:none;
+  transition:transform 0.2s ease,box-shadow 0.2s ease,border-color 0.2s ease;
+}
+a.card:hover,.grid .card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 8px 20px rgba(11,61,46,0.12);
+  border-color:var(--gold);
+}
+.card img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  border-radius:6px;
+  margin-bottom:10px;
+}
+.card h3{color:var(--green);margin-bottom:4px}
+
+/* About Expandable Panel */
+.about-details{
+  margin-top:14px;
+  background:var(--surface);
+  border-left:4px solid var(--green);
+  border-radius:6px;
+  padding:14px 18px;
+}
+.about-details summary{
+  cursor:pointer;
+  font-weight:700;
+  color:var(--green);
+}
+.details-body{margin-top:12px;line-height:1.7}
+.details-body ul{margin:10px 0 12px 20px}
+.details-body li{margin-bottom:6px}
+
+/* Footer */
+footer{
+  background:var(--green);
+  color:#fff;
+  text-align:center;
+  padding:22px;
+  font-size:14px;
+}
+footer a{color:var(--gold);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* Mobile Adjustments */
+@media (max-width:640px){
+  header{flex-direction:column;align-items:flex-start}
+  nav{gap:8px}
+  .hero{padding:64px 16px;min-height:auto}
+  .hero h1{font-size:28px}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">
+    <img src="assets/logo.webp" alt="KG Prime Group Ltd logo">
+    <span>KG PRIME GROUP LTD</span>
+  </a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="services/index.html">Services</a>
+    <a href="why-us/index.html">Why Us</a>
+    <a href="#contact">Contact</a>
+    <a href="#policy">Policy</a>
+    <a class="mhk-btn" href="mhk/index.html">Mummy's Heritage Kitchen</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Build &bull; Feed &bull; Grow</h1>
+  <p>Integrated operations across Kuresoi, Kiptororo, Bomet, and the Rift Valley corridor.</p>
+  <a class="btn" href="mhk/index.html">Open Mummy's Heritage Kitchen &rarr;</a>
+</section>
+
+<section id="about">
+  <h2>About KG Prime Group Ltd</h2>
+  <p>
+    KG Prime Group Ltd is a multi-division enterprise rooted in Kuresoi and Kiptororo, Nakuru County, serving communities across the Rift Valley corridor—including Bomet, Molo, and Nakuru—under one guiding model: <strong>Build &bull; Feed &bull; Grow</strong>.
+  </p>
+
+  <details class="about-details">
+    <summary>Read more about our mission, story &amp; divisions</summary>
+    <div class="details-body">
+      <p>
+        Founded to connect practical local production with modern digital operations, KG Prime Group Ltd runs an integrated ecosystem where each division reinforces the next:
+      </p>
+      <ul>
+        <li><strong>Agriculture &amp; Seed Multiplication:</strong> Highland potato (Shangi/Stephen and Unica) and Grano garden pea production in Kiptororo, Kuresoi, supplying both farmgate buyers and group food channels.</li>
+        <li><strong>Hospitality &amp; Catering:</strong> <em>Mummy's Heritage Kitchen</em> brings fresh, farm-sourced comfort food and catering services directly to customers.</li>
+        <li><strong>Dairy, Water &amp; Retail Essentials:</strong> Fresh milk, mursik, purified water, and food-grade packaging for households, farms, and retail outlets.</li>
+        <li><strong>Digital &amp; Technical Operations:</strong> Local cyber access, document formatting, and practical ERP recordkeeping to keep community services dependable.</li>
+      </ul>
+      <p>
+        <strong>Our Focus:</strong> Steady execution, honest quality, and long-term local value creation across every operating site.
+      </p>
+    </div>
+  </details>
+
+  <a class="btn" href="why-us/index.html">Why Choose Us, Team &amp; Story &rarr;</a>
+</section>
+
+<section id="services">
+  <h2>Core Divisions</h2>
+  <div class="grid">
+    <a class="card" href="services/index.html#agriculture"><img src="assets/core%20services.webp" alt="Core services"><h3>Agriculture &amp; Services</h3><p>Seed multiplication, farm inputs, and regional supply.</p></a>
+    <a class="card" href="services/index.html#dairy-water"><img src="assets/water%20and%20milk.webp" alt="Water and milk"><h3>Dairy &amp; Water</h3><p>Fresh milk, mursik, and purified water lines.</p></a>
+    <a class="card" href="services/index.html#packaging"><img src="assets/packaging.webp" alt="Packaging"><h3>Packaging</h3><p>Food-grade packs for farms and retail outlets.</p></a>
+    <a class="card" href="mhk/index.html"><img src="assets/Mhk.webp" alt="Mummy's Heritage Kitchen"><h3>Mummy's Heritage Kitchen</h3><p>Local comfort food &amp; catering portal.</p></a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact &amp; Visit Us</h2>
+  <div class="card" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;align-items:center">
+    <img src="assets/visit%20us.webp" alt="Visit KG Prime Group Ltd" style="width:95%;height:250px;object-fit:cover;border-radius:8px;margin:0">
+    <div>
+      <p><strong>Location:</strong> Kuresoi &amp; Kiptororo, Nakuru County</p>
+      <p style="margin-top:6px"><strong>Phone:</strong> <a href="tel:+254702729048" style="color:var(--green)">+254 702 729 048</a></p>
+      <p style="margin-top:6px"><strong>Email:</strong> <a href="mailto:info@kgprimegroup.co.ke" style="color:var(--green)">info@kgprimegroup.co.ke</a></p>
+      <p style="margin-top:10px;font-size:14px">Reach out for bulk produce, dairy &amp; water supply, food-grade packaging, or Mummy's Heritage Kitchen catering.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px">
+        <a class="btn" href="tel:+254702729048" style="margin-top:0">Call Us</a>
+        <a class="btn" href="https://wa.me/254702729048?text=Hello%20KG%20Prime%20Group%20Ltd" target="_blank" rel="noopener noreferrer" style="margin-top:0;background:var(--green);color:#fff">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="policy" style="border-bottom:0">
+  <h2>Policy</h2>
+  <div class="card">
+    <p><strong>Quality &amp; Freshness:</strong> All produce, dairy, water, and kitchen items are handled with strict hygiene and quality standards.</p>
+    <p style="margin-top:8px"><strong>Orders &amp; Privacy:</strong> Order details shared with Mummy's Heritage Kitchen or KG Prime Group Ltd are used solely to fulfill your request.</p>
+  </div>
+</section>
+
+<footer>KG PRIME GROUP LTD &copy; 2026 &bull; Kuresoi, Nakuru County &bull; <a href="#contact">Contact</a></footer>
+
+<script>
+document.querySelectorAll('a[href="#about"]').forEach((link) => {
+  link.addEventListener('click', () => {
+    const details = document.querySelector('#about details');
+    if (details) details.open = true;
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>keV power gas | KG Prime Group Ltd</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="#home" class="flex items-center gap-3">
+        <img src="assets/cylinders/logo.jpg" alt="keV power gas logo" class="h-11 w-11 rounded-lg img-cover border border-slate-200" />
+        <div>
+          <div class="text-lg font-black tracking-tight text-[#0f2447] leading-none">KEV <span class="text-amber-600">POWER GAS</span></div>
+          <div class="text-[10px] uppercase tracking-wider text-slate-500 mt-0.5">KG Prime Group Ltd</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-700">
+        <a href="#brands" class="hover:text-amber-600">Brands We Refill</a>
+        <a href="#prices" class="hover:text-amber-600">Our Prices</a>
+        <a href="#catalog" class="hover:text-amber-600">All Brands</a>
+        <a href="#gallery" class="hover:text-amber-600">Delivery &amp; Shop</a>
+      </nav>
+      <a id="topWaBtn" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-[#25d366] hover:brightness-95 text-white text-sm font-bold">
+        Order on WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero-bg text-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <div class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Gas Cylinders Refilling Company</div>
+        <h1 class="text-4xl sm:text-6xl font-black leading-[1.05]">
+          Safe. <span class="text-amber-400">Fast.</span><br />Reliable.
+        </h1>
+        <p class="text-slate-200 text-base max-w-lg">
+          Your trusted gas cylinder refilling station — exact weight refills, genuine Kenyan brands, and fast doorstep delivery.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a id="heroWaBtn" target="_blank" rel="noopener" class="px-6 py-3 rounded-full bg-amber-500 hover:bg-amber-600 text-white font-bold text-sm">
+            Order on WhatsApp
+          </a>
+          <a href="#prices" class="px-6 py-3 rounded-full border border-white/40 hover:bg-white/10 text-white font-bold text-sm">
+            View Prices →
+          </a>
+        </div>
+        <div class="pt-4 border-t border-white/15 flex flex-wrap gap-6 text-xs text-slate-200">
+          <span>✓ Safe &amp; Certified Refills</span>
+          <span>⚡ Same-Day Delivery</span>
+          <span>★ Genuine Brands</span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 relative">
+        <div class="absolute top-3 right-3 z-10 bg-white text-slate-800 rounded-xl px-4 py-2 shadow-lg text-xs">
+          <div class="font-bold text-[#0f2447]">Open Daily</div>
+          <div>Mon – Sat: 7am – 8pm</div>
+          <div>Sun: 9am – 6pm</div>
+        </div>
+        <img src="assets/cylinders/mainshop-hq.jpg" alt="keV power gas main shop" class="w-full h-80 sm:h-96 rounded-2xl img-cover border-2 border-white/20 shadow-2xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Brands -->
+  <section id="brands" class="max-w-7xl mx-auto px-4 py-14">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <h2 class="text-3xl sm:text-4xl font-black text-[#0f2447]">Brands <span class="text-amber-600">We Refill</span></h2>
+      <p class="text-slate-600 text-sm mt-2">We refill all major LPG brands to exact weight — safely and affordably.</p>
+    </div>
+    <div id="featuredGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="prices" class="bg-white border-y border-slate-200 py-14">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-4 space-y-2">
+          <h2 class="text-3xl sm:text-4xl font-black text-[#0f2447]">Our Prices</h2>
+          <div class="text-xl font-bold text-amber-600">Simple. Transparent.</div>
+          <p class="text-sm text-slate-600">No hidden charges. Pay on delivery or via M-Pesa.</p>
+        </div>
+
+        <div class="lg:col-span-4 bg-[#f8fafc] border border-slate-200 rounded-2xl p-6 card-shadow">
+          <div class="text-3xl font-black text-[#0f2447]">6 KG</div>
+          <p class="text-xs text-slate-500 mt-1">Perfect for small homes &amp; cooking</p>
+          <div class="text-3xl font-black text-[#0f2447] mt-4">KSh 850 <span class="text-sm font-medium text-slate-500">Refill</span></div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700">
+            <li>✓ Exact weight refill</li>
+            <li>✓ Safety checked</li>
+            <li>✓ Fast delivery</li>
+          </ul>
+          <button data-open-size="6kg" class="mt-6 w-full py-2.5 rounded-xl bg-[#25d366] hover:brightness-95 text-white font-bold text-sm">
+            Order 6KG
+          </button>
+        </div>
+
+        <div class="lg:col-span-4 relative overflow-hidden bg-gradient-to-br from-[#0f2447] to-[#0a1931] text-white rounded-2xl p-6 card-shadow">
+          <div class="popular-ribbon">Popular</div>
+          <div class="text-3xl font-black">13 KG</div>
+          <p class="text-xs text-slate-300 mt-1">Ideal for family &amp; business use</p>
+          <div class="text-3xl font-black mt-4">KSh 1,700 <span class="text-sm font-medium text-slate-300">Refill</span></div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-200">
+            <li>✓ Exact weight refill</li>
+            <li>✓ Safety checked</li>
+            <li>✓ Priority delivery</li>
+          </ul>
+          <button data-open-size="13kg" class="mt-6 w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-sm">
+            Order 13KG
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Kenyan Catalog -->
+  <section id="catalog" class="max-w-7xl mx-auto px-4 py-14 space-y-5">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-black text-[#0f2447]">All Kenyan LPG Brands</h2>
+        <p class="text-sm text-slate-600">Search or filter by market tier to call or WhatsApp your order.</p>
+      </div>
+      <span id="catalogCount" class="text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-800"></span>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2">
+      <input id="brandSearch" type="search" placeholder="Search brand (e.g. Lake, Top, Total)..." class="px-3 py-2 rounded-lg border border-slate-300 bg-white text-sm w-full sm:w-72" />
+      <button data-tier="ALL" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#0f2447] text-white">All</button>
+      <button data-tier="Major" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700">Major</button>
+      <button data-tier="Regional" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700">Regional</button>
+      <button data-tier="Independent" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700">Independent</button>
+    </div>
+
+    <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+  </section>
+
+  <!-- Delivery & Community Gallery -->
+  <section id="gallery" class="max-w-7xl mx-auto px-4 pb-14">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <figure class="bg-white rounded-2xl overflow-hidden border border-slate-200 card-shadow">
+        <img src="assets/cylinders/home-delivery.jpg" alt="Doorstep gas delivery" class="w-full h-56 img-cover" />
+        <figcaption class="p-3 text-sm font-bold text-[#0f2447]">Fast Home Delivery</figcaption>
+      </figure>
+      <figure class="bg-white rounded-2xl overflow-hidden border border-slate-200 card-shadow">
+        <img src="assets/cylinders/happy-client.jpg" alt="Satisfied customer" class="w-full h-56 img-cover" />
+        <figcaption class="p-3 text-sm font-bold text-[#0f2447]">Trusted by Local Customers</figcaption>
+      </figure>
+      <figure class="bg-white rounded-2xl overflow-hidden border border-slate-200 card-shadow">
+        <img src="assets/cylinders/happy-family.jpg" alt="Family cooking safely" class="w-full h-56 img-cover" />
+        <figcaption class="p-3 text-sm font-bold text-[#0f2447]">Safe Cooking for Every Home</figcaption>
+      </figure>
+    </div>
+  </section>
+<!-- KG Prime ERP Sync Bar -->
+  <section class="bg-[#0f2447] border-t border-white/10 text-white py-4 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="font-bold text-amber-400 mr-1">KG Prime Group:</span>
+        <span class="px-2.5 py-1 rounded bg-white/10">Farm</span>
+        <span class="px-2.5 py-1 rounded bg-white/10">MHK</span>
+        <span class="px-2.5 py-1 rounded bg-amber-500 font-bold">Gas (Active)</span>
+        <span class="px-2.5 py-1 rounded bg-white/10">KeV Cyber Solution</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="exportInventoryBtn" class="px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 font-semibold">
+          Export gas_inventory.csv
+        </button>
+        <button id="exportOrdersBtn" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-600 font-bold">
+          Export gas_orders.csv (<span id="savedOrdersCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#0a1931] text-slate-300 text-xs py-6 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="font-bold text-white">keV power gas · KG Prime Group Ltd</div>
+      <div>Divisions: Farm · MHK · Gas · KeV Cyber Solution</div>
+      <div>Call / WhatsApp: <span id="callPhoneText" class="text-amber-400 font-semibold"></span></div>
+    </div>
+  </footer>
+
+  <!-- Call / WhatsApp Order Modal -->
+  <div id="orderModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-black text-[#0f2447]">Order Gas Cylinder</h3>
+        <button id="closeModalBtn" class="text-slate-500 hover:text-slate-800 font-bold text-lg">&times;</button>
+      </div>
+      <div class="space-y-3 text-sm">
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Brand</label>
+          <select id="orderBrand" class="w-full border border-slate-300 rounded-lg px-3 py-2 bg-white"></select>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Size</label>
+            <select id="orderSize" class="w-full border border-slate-300 rounded-lg px-3 py-2 bg-white">
+              <option value="6kg">6 KG</option>
+              <option value="13kg">13 KG</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Order Type</label>
+            <select id="orderType" class="w-full border border-slate-300 rounded-lg px-3 py-2 bg-white">
+              <option value="Refill Swap">Refill Swap</option>
+              <option value="New Cylinder + Gas">New + Deposit</option>
+            </select>
+          </div>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between">
+          <span class="text-xs text-slate-600 font-semibold">Estimated Total</span>
+          <span id="orderTotal" class="text-lg font-black text-[#0f2447]">KSh 850</span>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-3 pt-1">
+        <a id="orderCallBtn" class="text-center py-2.5 rounded-xl bg-[#0f2447] hover:bg-[#16325c] text-white font-bold text-sm">
+          Call to Order
+        </a>
+        <a id="orderWaBtn" target="_blank" rel="noopener" class="text-center py-2.5 rounded-xl bg-[#25d366] hover:brightness-95 text-white font-bold text-sm">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="description" content="Mummy's Heritage Kitchen — Fresh Kuresoi harvest, crispy chips, and hearty home-style meals. Est. 2028 on Bomet University Road.">
+<meta property="og:title" content="Mummy's Heritage Kitchen | Mum says eat first.">
+<meta property="og:description" content="Fresh Kuresoi harvest, crispy chips & hearty home-style meals. Order on WhatsApp: +254 702 729 048.">
+<meta property="og:type" content="website">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mummy's Heritage Kitchen</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:#fff6e8;color:#351b0d;padding-bottom:96px}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
+.top{background:#fff6e8;padding:14px 18px 8px;position:sticky;top:0;z-index:30;box-shadow:0 2px 14px #5a2d0d14}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:58px;height:58px;border:2px solid #d99a16;border-radius:50%;overflow:hidden;background:#fff;flex:none}
+.logo img{width:100%;height:100%;object-fit:contain;padding:2px;display:block}
+.brand h1{font-family:"Playfair Display",serif;font-size:23px;line-height:1.05;margin:0}
+.brand p{margin:2px 0 0;color:#c58a00;font-family:"Playfair Display",serif;font-style:italic}
+.burger{margin-left:auto;background:none;border:0;font-size:28px;color:#351b0d}
+.nav{display:flex;align-items:center;gap:24px;margin-top:13px;font-weight:700;font-size:15px}
+.nav a{padding-bottom:7px}.nav a.active{border-bottom:3px solid #f2b705}
+.tray-btn{margin-left:auto;background:#4a1f0d;color:#fff;border:0;border-radius:12px;padding:11px 16px;font-weight:800;position:relative}
+.tray-btn span{position:absolute;top:-9px;right:-7px;background:#f2b705;color:#351b0d;width:22px;height:22px;border-radius:50%;font-size:12px;display:grid;place-items:center}
+.hero{margin:0;background:linear-gradient(90deg,#1d0d05e8 0%,#1d0d05b8 48%,#1d0d0522),url("images/hero.webp") center/cover;color:#fff;padding:28px 20px 0;min-height:430px;display:flex;flex-direction:column}
+.pill{align-self:flex-start;background:#f5b301;color:#351b0d;font-weight:800;font-size:13px;padding:8px 14px;border-radius:99px}
+.hero h2{font-family:"Playfair Display",serif;font-size:58px;line-height:.98;margin:22px 0 14px;font-weight:600}
+.hero h2 em{color:#f5b301;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.hero p{font-size:18px;line-height:1.45;max-width:330px;margin:0 0 22px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.wa{background:#19b653;color:#fff;border:0;border-radius:14px;padding:16px 20px;font-size:17px;font-weight:800}
+.cream{background:#fff1d2;color:#351b0d;border:0;border-radius:14px;padding:16px 20px;font-size:17px;font-weight:800}
+.info{margin:auto -20px 0;background:#351607e8;display:flex;justify-content:space-between;gap:8px;padding:15px 18px;font-size:13px;font-weight:700}
+main{max-width:1050px;margin:auto;padding:18px 16px}
+.search{display:flex;background:#fff;border-radius:16px;padding:6px;box-shadow:0 4px 18px #5a2d0d18}
+.search input{flex:1;border:0;outline:0;padding:12px;font-size:16px;background:transparent;margin:0}
+.search button{background:#f5b301;border:0;border-radius:12px;width:52px;font-size:20px}
+.filters{display:flex;gap:10px;align-items:center;margin:18px 0;overflow:auto}
+.filter{background:#fff;border:1.5px solid #8a6a55;border-radius:99px;padding:11px 18px;font-weight:800;white-space:nowrap}
+.filter.active{background:#4a1f0d;color:#fff;border-color:#4a1f0d}
+.viewall{margin-left:auto;color:#c58a00;font-weight:800;white-space:nowrap}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:10px}
+.section-head h2{font-family:"Playfair Display",serif;font-size:29px;margin:8px 0 14px}
+.section-head p{font-size:13px;font-weight:700}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fffdf8;border-radius:18px;overflow:hidden;box-shadow:0 5px 18px #5a2d0d16}
+.card-img{position:relative;background:#ffeec8}.card img{width:100%;height:165px;object-fit:cover;display:block}
+.badge{position:absolute;top:10px;left:10px;background:#ffd23f;padding:6px 10px;border-radius:99px;font-size:12px;font-weight:800}
+.plus{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;border:0;background:#f5b301;font-size:24px;font-weight:800}
+.card-body{padding:13px}.card h3{margin:0;font-size:19px}
+.stars{color:#f0a500;font-size:13px;margin:5px 0}.stars b{color:#351b0d}
+.card p{margin:5px 0 12px;color:#5f4636;line-height:1.35;font-size:14px;min-height:38px}
+.card-foot{display:flex;justify-content:space-between;align-items:center}
+.price{font-weight:900;font-size:19px}.add{background:#fff;border:1.5px solid #351b0d;border-radius:99px;padding:9px 17px;font-weight:800}
+.panel{background:#fffdf8;border-radius:20px;padding:20px;margin:24px 0;box-shadow:0 5px 18px #5a2d0d14}
+.panel h2{font-family:"Playfair Display",serif;margin-top:0}
+.panel img.cover{width:100%;border-radius:16px;display:block}
+input,select,textarea{width:100%;padding:13px;margin:6px 0 13px;border:1px solid #d8c3ae;border-radius:12px;font-size:16px;background:#fff}
+.btn{background:#f5b301;border:0;border-radius:12px;padding:14px 18px;font-weight:900}
+.btn-dark{background:#4a1f0d;color:#fff;border:0;border-radius:12px;padding:14px 18px;font-weight:900}
+.btn-outline{background:#fff;border:1.5px solid #4a1f0d;border-radius:12px;padding:13px 18px;font-weight:900}
+.btn-outline.active{background:#4a1f0d;color:#fff}
+.row{display:flex;gap:10px}.row>*{flex:1}.hidden{display:none!important}
+.cart-item{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #f0dfca;padding:11px 0}
+.qty button{width:32px;height:32px;border-radius:50%;border:0;background:#ffe1a1;font-weight:900}
+.status{font-weight:800;color:#9a4a00}
+.stamp{display:inline-grid;place-items:center;width:42px;height:42px;border:2px dashed #d99a16;border-radius:50%;margin:4px}
+.stamp.on{background:#f5b301}
+.float-tray{position:fixed;right:16px;bottom:92px;z-index:40;background:#4a1f0d;color:#fff;border:0;border-radius:14px;padding:15px 18px;font-weight:900;box-shadow:0 8px 24px #0005}
+.float-tray b{background:#f5b301;color:#351b0d;border-radius:50%;padding:3px 8px;margin-left:8px}
+.bottom{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#4a1f0d;color:#fff;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:10px 0 12px;border-radius:20px 20px 0 0}
+.bottom a{font-size:13px}.bottom span{display:block;font-size:23px}.bottom a.active{color:#f5b301}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.nav{gap:17px}.nav a:nth-child(3){display:none}.hero h2{font-size:52px}.grid{gap:12px}.card img{height:132px}.card h3{font-size:17px}.price{font-size:16px}.add{padding:8px 12px}.info{font-size:11px}}
+</style>
+</head>
+<body id="home">
+
+<header class="top">
+  <div class="brand">
+    <div class="logo"><img src="images/logo.webp" alt="MHK logo" data-fallback="1"></div>
+    <div><h1>Mummy's<br>Heritage Kitchen</h1><p>Mum says eat first.</p></div>
+    <button class="burger" type="button" aria-label="Menu">☰</button>
+  </div>
+  <nav class="nav">
+    <a class="active" href="#menu">Menu</a><a href="#about">About</a>
+    <a href="#services">Services</a><a href="#contact">Contact</a>
+    <a href="../index.html">← KG Prime Group</a>
+    <button class="tray-btn" type="button" onclick="goCart()">🧺 Tray <span id="tray-count">0</span></button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="pill">🌿 Est. 2028 • Bomet University Road</div>
+  <h2>Mum says<br><em>eat first.</em></h2>
+  <p>Fresh Kuresoi Harvest, crispy chips &amp; hearty home-style meals made with love.</p>
+  <div class="hero-btns">
+    <button class="wa" type="button" onclick="goCart()">◉ Order on WhatsApp</button>
+    <button class="cream" type="button" onclick="document.getElementById('menu').scrollIntoView()">Build Your Tray →</button>
+  </div>
+  <div class="info"><span>📍 Bomet University Road</span><span>◷ Open Daily 8am - 9pm</span><span>🌿 Fresh Kuresoi Harvest</span></div>
+</section>
+
+<main>
+  <div class="search"><input id="search" placeholder="Search chips, combos, drinks..."><button type="button" aria-label="Search">⚙</button></div>
+
+  <div class="filters" id="menu">
+    <button class="filter active" type="button" data-cat="all">● All</button>
+    <button class="filter" type="button" data-cat="chips">🍟 Chips</button>
+    <button class="filter" type="button" data-cat="combos">🍔 Combos</button>
+    <button class="filter" type="button" data-cat="drinks">🥤 Drinks</button>
+    <a class="viewall" href="#menu">View all ›</a>
+  </div>
+
+  <div class="section-head"><h2>Popular on the Menu</h2><p>Fresh • Hot • Made to Order</p></div>
+  <div id="menu-grid" class="grid"></div>
+
+  <section class="panel" id="cart">
+    <h2>Your Tray</h2>
+    <div id="cart-items"><p>Your tray is empty.</p></div>
+    <label><input type="checkbox" id="extra-cheese" style="width:auto"> Extra cheese, KES 50</label><br>
+    <label><input type="checkbox" id="extra-sauce" style="width:auto"> Extra masala sauce, KES 30</label>
+    <h3>Total: KES <span id="total">0</span></h3>
+    <label>Your name</label><input id="pickup-name" placeholder="Full name">
+    <label>Phone</label><input id="mpesa-phone" placeholder="0712345678">
+    <label>Fulfilment</label><select id="fulfilment"><option>Pickup</option><option>Delivery</option></select>
+    <label>Time</label><input id="pickup-time" placeholder="Example 1:30 PM">
+    <label>Notes</label><textarea id="notes" placeholder="Less spicy, extra kachumbari..."></textarea>
+    <div class="row"><button class="wa" type="button" id="whatsapp-btn">Order on WhatsApp</button>
+    <button class="btn-outline" type="button" id="clear-cart">Clear</button></div>
+    <p class="status" id="order-status"></p>
+  </section>
+
+  <section class="panel" id="account">
+    <h2>MHK Family Card</h2><div id="stamps"></div>
+    <p>Collect 6 stamps, next masala chips free.</p>
+    <div class="row"><button id="tab-login" type="button" class="btn-outline active">Login</button>
+    <button id="tab-register" type="button" class="btn-outline">Register</button></div><br>
+
+    <form id="login-form">
+      <label>Email</label><input id="login-email" type="email">
+      <label>Password</label><input id="login-password" type="password">
+      <button class="btn-dark" style="width:100%">Login with Password</button><br><br>
+      <button id="login-otp-btn" type="button" class="btn-outline" style="width:100%">Login with OTP Instead</button>
+    </form>
+
+    <form id="register-form" class="hidden">
+      <label>Full name</label><input id="reg-name">
+      <label>Phone</label><input id="reg-phone" placeholder="0712345678">
+      <label>Email</label><input id="reg-email" type="email">
+      <label>Password</label><input id="reg-password" type="password">
+      <label>Confirm password</label><input id="reg-password2" type="password">
+      <button class="btn-dark" style="width:100%">Create Account, Send OTP</button>
+    </form>
+
+    <form id="otp-form" class="hidden">
+      <h3>Enter OTP Code</h3><p id="otp-msg"></p>
+      <label>Email</label><input id="otp-email" type="email">
+      <label>6 digit code</label><input id="otp-code" inputmode="numeric" maxlength="6">
+      <div class="row"><button class="btn">Verify OTP</button>
+      <button id="resend-otp-btn" type="button" class="btn-outline">Resend</button>
+      <button id="cancel-otp-btn" type="button" class="btn-outline">Back</button></div>
+    </form>
+
+    <div id="account-logged-in" class="hidden">
+      <p id="welcome-msg"></p>
+      <div class="row"><button id="logout-btn" type="button" class="btn-outline">Logout</button>
+      <button id="clear-account-btn" type="button" class="btn-outline">Clear Profile</button></div>
+    </div>
+    <p class="status" id="acct-status"></p>
+  </section>
+
+  <section class="panel" id="about">
+    <h2>About</h2>
+    <img class="cover" src="images/cover.webp" alt="Mummy's Heritage Kitchen" data-fallback="1">
+    <p>Home-style meals on Bomet University Road, made fresh daily with Kuresoi harvest potatoes.</p>
+  </section>
+  <section class="panel" id="services"><h2>Services</h2><p>Pickup, delivery, family trays and student combos. Open daily 8am to 9pm.</p></section>
+  <section class="panel" id="contact"><h2>Contact</h2><p>Bomet University Road • 0702729048 • Order on WhatsApp for fastest response.</p></section>
+</main>
+
+<button class="float-tray" id="float-tray" type="button" onclick="goCart()">🧺 View Tray (0) • KES 0 <b>›</b></button>
+
+<nav class="bottom">
+  <a class="active" href="#home"><span>⌂</span>Home</a>
+  <a href="#menu"><span>▤</span>Menu</a>
+  <a href="#services"><span>♧</span>Services</a>
+  <a href="#contact"><span>♙</span>Contact</a>
+</nav>
+
+<script>
+const SUPABASE_URL="https://otkemrbojhiwjhzxqtlh.supabase.co";
+const SUPABASE_ANON_KEY="sb_publishable__rRrSLPbcKLcoab-LwXWuw_jxZgy0eb";
+const WHATSAPP_NUMBER="254702729048";
+const DELIVERY_FEE=100;
+const IMAGE_DIR="images";
+const FALLBACK_IMAGE=`${IMAGE_DIR}/logo.webp`;
+
+const supabaseClient=window.supabase&&!SUPABASE_ANON_KEY.includes("PASTE_")
+ ?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
+const $=id=>document.getElementById(id);
+
+const MENU=[
+{id:"chips-masala",name:"Masala Chips",category:"chips",price:250,badge:"Bestseller",rating:"4.9 (120)",description:"Crispy chips tossed in tangy mum's masala sauce.",image:`${IMAGE_DIR}/masala-chips.webp`},
+{id:"chips-reg",name:"Plain Chips",category:"chips",price:150,badge:"",rating:"4.8 (96)",description:"Golden, crispy & lightly salted. Kuresoi potatoes.",image:`${IMAGE_DIR}/plain-chips.webp`},
+{id:"combo-burger",name:"Burger Combo",category:"combos",price:450,badge:"Value Combo",rating:"4.9 (88)",description:"Juicy beef burger + chips + soda.",image:`${IMAGE_DIR}/burger-combo.webp`},
+{id:"drink-chai",name:"Spiced Chai",category:"drinks",price:80,badge:"",rating:"4.7 (64)",description:"Slow-brewed with ginger, cinnamon & love.",image:`${IMAGE_DIR}/spiced-chai.webp`},
+{id:"combo-kuku",name:"Chips Kuku",category:"combos",price:350,badge:"Student Favourite",rating:"4.9 (102)",description:"Chips with spiced chicken.",image:`${IMAGE_DIR}/chips-kuku.webp`},
+{id:"combo-samosas",name:"Crispy Samosas",category:"combos",price:150,badge:"",rating:"4.8 (83)",description:"Golden samosas with kachumbari.",image:`${IMAGE_DIR}/samosas.webp`},
+{id:"drink-lemon",name:"Fresh Lemonade",category:"drinks",price:90,badge:"",rating:"4.7 (38)",description:"Chilled citrus cooler.",image:`${IMAGE_DIR}/fresh-lemonade.webp`},
+{id:"drink-soda",name:"Chilled Soda",category:"drinks",price:70,badge:"",rating:"4.6 (90)",description:"Assorted cold sodas.",image:`${IMAGE_DIR}/soda-variety.webp`}
+];
+
+let cart=JSON.parse(localStorage.getItem("mhk_cart")||"[]");
+let currentUser=null,pendingProfile=null,activeCat="all";
+const normalizePhone=p=>{p=p.replace(/\D/g,"");return p.startsWith("254")?"0"+p.slice(3):p;};
+const isValidPhone=p=>/^0[17]\d{8}$/.test(p);
+const getStamps=()=>Math.min(6,parseInt(localStorage.getItem("mhk_stamps")||"0"));
+function renderStamps(){$("stamps").innerHTML=Array.from({length:6},(_,i)=>
+ `<span class="stamp ${i<getStamps()?"on":""}">${i<getStamps()?"★":i+1}</span>`).join("");}
+function addStamp(){const s=getStamps()>=6?0:getStamps()+1;localStorage.setItem("mhk_stamps",s);renderStamps();}
+function getExtras(){const e=[];if($("extra-cheese").checked)e.push({name:"Extra cheese",price:50});
+ if($("extra-sauce").checked)e.push({name:"Extra masala sauce",price:30});return e;}
+function cartTotal(){let t=cart.reduce((s,i)=>s+i.price*i.qty,0)+getExtras().reduce((s,e)=>s+e.price,0);
+ if($("fulfilment").value==="Delivery"&&cart.length)t+=DELIVERY_FEE;return t;}
+function goCart(){$("cart").scrollIntoView({behavior:"smooth"});}
+
+function attachImageFallbacks(root=document){
+ root.querySelectorAll("img[data-fallback]").forEach(img=>{
+  img.addEventListener("error",()=>{
+   if(img.dataset.fallbackDone)return;
+   img.dataset.fallbackDone="1";
+   img.src=FALLBACK_IMAGE;
+  },{once:true});
+ });
+}
+
+function renderMenu(){
+ const q=$("search").value.toLowerCase();
+ const grid=$("menu-grid");
+ grid.innerHTML=MENU
+  .filter(i=>(activeCat==="all"||i.category===activeCat)&&i.name.toLowerCase().includes(q))
+  .map(i=>`<article class="card">
+   <div class="card-img"><img src="${i.image}" alt="${i.name}" data-fallback="1">
+   ${i.badge?`<span class="badge">${i.badge}</span>`:""}
+   <button class="plus" type="button" onclick="addToCart('${i.id}')">+</button></div>
+   <div class="card-body"><h3>${i.name}</h3>
+   <div class="stars">★★★★★ <b>${i.rating}</b></div><p>${i.description}</p>
+   <div class="card-foot"><span class="price">KES ${i.price}</span>
+   <button class="add" type="button" onclick="addToCart('${i.id}')">Add +</button></div></div>
+  </article>`).join("")||"<p>No items found.</p>";
+ attachImageFallbacks(grid);
+}
+function addToCart(id){const item=MENU.find(i=>i.id===id),found=cart.find(i=>i.id===id);
+ found?found.qty++:cart.push({...item,qty:1});renderCart();}
+function changeQty(id,d){const i=cart.find(x=>x.id===id);if(!i)return;i.qty+=d;
+ if(i.qty<1)cart=cart.filter(x=>x.id!==id);renderCart();}
+function renderCart(){
+ localStorage.setItem("mhk_cart",JSON.stringify(cart));
+ const count=cart.reduce((s,i)=>s+i.qty,0),total=cartTotal();
+ $("tray-count").textContent=count;$("total").textContent=total;
+ $("float-tray").innerHTML=`🧺 View Tray (${count}) • KES ${total} <b>›</b>`;
+ $("cart-items").innerHTML=cart.length?cart.map(i=>`<div class="cart-item">
+  <span><b>${i.name}</b><br>KES ${i.price} x ${i.qty}</span>
+  <span class="qty"><button type="button" onclick="changeQty('${i.id}',-1)">-</button> ${i.qty}
+  <button type="button" onclick="changeQty('${i.id}',1)">+</button></span></div>`).join("")
+  :"<p>Your tray is empty.</p>";
+}
+document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));
+ b.classList.add("active");activeCat=b.dataset.cat;renderMenu();});
+$("search").oninput=renderMenu;
+["extra-cheese","extra-sauce","fulfilment"].forEach(id=>$(id).onchange=renderCart);
+$("clear-cart").onclick=()=>{cart=[];renderCart();};
+
+/* Auth and OTP */
+const acctStatus=$("acct-status");
+function showAuth(m){$("login-form").classList.toggle("hidden",m!=="login");
+ $("register-form").classList.toggle("hidden",m!=="register");$("otp-form").classList.add("hidden");
+ $("tab-login").classList.toggle("active",m==="login");
+ $("tab-register").classList.toggle("active",m==="register");}
+$("tab-login").onclick=()=>showAuth("login");
+$("tab-register").onclick=()=>showAuth("register");
+$("cancel-otp-btn").onclick=()=>showAuth("login");
+function setLoggedIn(p){localStorage.setItem("mhk_profile",JSON.stringify(p));
+ $("pickup-name").value=p.name||"";$("mpesa-phone").value=p.phone||"";
+ $("login-form").classList.add("hidden");$("register-form").classList.add("hidden");
+ $("otp-form").classList.add("hidden");$("account-logged-in").classList.remove("hidden");
+ $("welcome-msg").textContent=`Welcome, ${p.name}. You are logged in.`;}
+function setLoggedOut(){currentUser=null;localStorage.removeItem("mhk_profile");
+ $("account-logged-in").classList.add("hidden");showAuth("login");}
+function showOtp(email,profile=null){pendingProfile=profile;
+ $("login-form").classList.add("hidden");$("register-form").classList.add("hidden");
+ $("otp-form").classList.remove("hidden");$("otp-email").value=email;
+ $("otp-code").value="";$("otp-code").focus();
+ $("otp-msg").textContent=`We sent a 6 digit code to ${email}. Check inbox and spam.`;}
+async function saveProfile(user,p){
+ await supabaseClient.from("profiles").upsert({id:user.id,full_name:p.name,phone:p.phone,email:p.email,role:"customer"});
+ await supabaseClient.from("loyalty_stamps").upsert({customer_id:user.id,stamps:getStamps()});}
+async function loadUserProfile(user){currentUser=user;
+ const{data:profile}=await supabaseClient.from("profiles").select("*").eq("id",user.id).single();
+ const{data:loyalty}=await supabaseClient.from("loyalty_stamps").select("stamps").eq("customer_id",user.id).single();
+ if(loyalty){localStorage.setItem("mhk_stamps",loyalty.stamps);renderStamps();}
+ setLoggedIn({name:profile?.full_name||user.user_metadata?.full_name||user.email,
+ phone:profile?.phone||user.user_metadata?.phone||"",email:user.email});}
+
+$("register-form").onsubmit=async e=>{e.preventDefault();
+ const name=$("reg-name").value.trim(),phone=normalizePhone($("reg-phone").value);
+ const email=$("reg-email").value.trim().toLowerCase(),password=$("reg-password").value;
+ if(!name)return acctStatus.textContent="Enter full name.";
+ if(!isValidPhone(phone))return acctStatus.textContent="Enter valid phone starting 07 or 01.";
+ if(password.length<6)return acctStatus.textContent="Password must be at least 6 characters.";
+ if(password!==$("reg-password2").value)return acctStatus.textContent="Passwords do not match.";
+ if(!supabaseClient)return acctStatus.textContent="Paste Supabase anon key first.";
+ acctStatus.textContent="Creating account, sending OTP...";
+ const{data,error}=await supabaseClient.auth.signUp({email,password,options:{data:{full_name:name,phone}}});
+ if(error)return acctStatus.textContent=error.message;
+ acctStatus.textContent="";showOtp(email,{name,phone,email});
+ if(data.user&&data.session)await saveProfile(data.user,{name,phone,email});
+};
+
+$("login-form").onsubmit=async e=>{e.preventDefault();
+ if(!supabaseClient)return acctStatus.textContent="Paste Supabase anon key first.";
+ acctStatus.textContent="Logging in...";
+ const{data,error}=await supabaseClient.auth.signInWithPassword({
+  email:$("login-email").value.trim().toLowerCase(),password:$("login-password").value});
+ if(error)return acctStatus.textContent=error.message;
+ await loadUserProfile(data.user);acctStatus.textContent="Logged in successfully.";
+};
+
+$("login-otp-btn").onclick=async()=>{
+ const email=$("login-email").value.trim().toLowerCase();
+ if(!email.includes("@"))return acctStatus.textContent="Enter email first, then tap Login with OTP.";
+ if(!supabaseClient)return acctStatus.textContent="Paste Supabase anon key first.";
+ acctStatus.textContent="Sending OTP...";
+ const{error}=await supabaseClient.auth.signInWithOtp({email,options:{shouldCreateUser:false}});
+ if(error)return acctStatus.textContent=error.message;
+ acctStatus.textContent="";showOtp(email);
+};
+
+$("resend-otp-btn").onclick=async()=>{
+ if(!supabaseClient)return acctStatus.textContent="Paste Supabase anon key first.";
+ const email=$("otp-email").value.trim().toLowerCase();
+ const{error}=await supabaseClient.auth.signInWithOtp({email,options:{shouldCreateUser:!!pendingProfile}});
+ acctStatus.textContent=error?error.message:"New code sent.";
+};
+
+$("otp-form").onsubmit=async e=>{e.preventDefault();
+ if(!supabaseClient)return acctStatus.textContent="Paste Supabase anon key first.";
+ const email=$("otp-email").value.trim().toLowerCase(),token=$("otp-code").value.trim();
+ if(token.length!==6)return acctStatus.textContent="Enter 6 digit code.";
+ acctStatus.textContent="Verifying...";
+ let r=await supabaseClient.auth.verifyOtp({email,token,type:"email"});
+ if(r.error)r=await supabaseClient.auth.verifyOtp({email,token,type:"signup"});
+ if(r.error)return acctStatus.textContent=r.error.message;
+ if(pendingProfile)await saveProfile(r.data.user,pendingProfile);
+ pendingProfile=null;await loadUserProfile(r.data.user);
+ acctStatus.textContent="OTP verified. Welcome to MHK Family Card.";
+};
+
+$("logout-btn").onclick=async()=>{if(supabaseClient)await supabaseClient.auth.signOut();setLoggedOut();acctStatus.textContent="Logged out.";};
+$("clear-account-btn").onclick=async()=>{
+ if(supabaseClient)await supabaseClient.auth.signOut();
+ localStorage.removeItem("mhk_stamps");renderStamps();setLoggedOut();
+ acctStatus.textContent="Saved profile cleared.";
+};
+
+async function saveOrderToSupabase(order,notes){
+ if(!supabaseClient)return null;
+ try{
+  const{data,error}=await supabaseClient.from("orders").insert({
+   customer_id:currentUser?.id||null,customer_name:order.name,phone:order.phone,
+   fulfilment:$("fulfilment").value,total:order.total,status:"pending",
+   pickup_time:$("pickup-time").value||null,notes:notes||null
+  }).select().single();
+  if(error){console.error(error);return null;}
+  const items=[
+   ...cart.map(i=>({order_id:data.id,item_id:i.id,item_name:i.name,quantity:i.qty,unit_price:i.price})),
+   ...getExtras().map(x=>({order_id:data.id,item_id:null,item_name:x.name,quantity:1,unit_price:x.price})),
+   ...($("fulfilment").value==="Delivery"?[{order_id:data.id,item_id:null,item_name:"Delivery",quantity:1,unit_price:DELIVERY_FEE}]:[])
+  ];
+  const{error:itemsErr}=await supabaseClient.from("order_items").insert(items);
+  if(itemsErr)console.error(itemsErr);
+  if(currentUser)await supabaseClient.from("loyalty_stamps").upsert({customer_id:currentUser.id,stamps:getStamps()});
+  return data.id;
+ }catch(err){console.error(err);return null;}
+}
+
+$("whatsapp-btn").onclick=async()=>{
+ const name=$("pickup-name").value.trim(),phone=normalizePhone($("mpesa-phone").value);
+ const notes=$("notes").value.trim();
+ if(!cart.length)return $("order-status").textContent="Add items to cart first.";
+ if(!name)return $("order-status").textContent="Enter your name.";
+ if(!isValidPhone(phone))return $("order-status").textContent="Enter valid phone starting 07 or 01.";
+ const order={name,phone,total:cartTotal()};
+ addStamp();
+ const orderId=await saveOrderToSupabase(order,notes);
+ const lines=cart.map(i=>`${i.qty} x ${i.name} = KES ${i.price*i.qty}`);
+ getExtras().forEach(x=>lines.push(`1 x ${x.name} = KES ${x.price}`));
+ if($("fulfilment").value==="Delivery")lines.push(`Delivery = KES ${DELIVERY_FEE}`);
+ const msg=`Hello Mummy's Heritage Kitchen, I want to order:\n\n${lines.join("\n")}\n\nTotal: KES ${order.total}\nName: ${name}\nPhone: ${phone}\n${$("fulfilment").value}: ${$("pickup-time").value||"ASAP"}\nNotes: ${notes||"None"}${orderId?`\nOrder ID: ${orderId}`:""}`;
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank");
+ $("order-status").textContent="Order saved. Complete sending on WhatsApp.";
+};
+
+attachImageFallbacks();
+renderMenu();renderCart();renderStamps();
+(async()=>{
+ const saved=JSON.parse(localStorage.getItem("mhk_profile")||"null");
+ if(saved?.name)setLoggedIn(saved);
+ if(supabaseClient){
+  const{data}=await supabaseClient.auth.getSession();
+  if(data.session?.user)await loadUserProfile(data.session.user);
+ }
+})();
+</script>
+</body>
+</html>
