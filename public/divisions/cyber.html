@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kev E-Cyber Solution — Fair pricing, printing, eCitizen & KRA services, phone & electrical accessories, downloadable land sale/lease templates, receipts, and hardware/software repairs in Kuresoi & Nakuru. Contact: +254 702 729 048.">
+<title>Kev E-Cyber Solution | KG Prime Group Ltd</title>
+<link rel="icon" href="../assets/logo.webp">
+<style>
+:root{
+  --green:#0B3D2E;
+  --green-2:#145A44;
+  --navy:#0c2340;
+  --gold:#C9A227;
+  --cream:#FFF8E7;
+  --bg:#f5f7f6;
+  --card:#ffffff;
+  --ink:#17221d;
+  --muted:#52615a;
+  --line:#dce4e0;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);line-height:1.5;padding-bottom:74px}
+
+/* Top Utility Bar */
+.topbar{
+  background:var(--navy);
+  color:#e9eef5;
+  font-size:12px;
+  padding:7px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.topbar-group{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.topbar a{color:#fff;text-decoration:none}
+.topbar a:hover{color:var(--gold)}
+
+/* Main Header */
+header{
+  background:#fff;
+  border-bottom:1px solid var(--line);
+  position:sticky;
+  top:0;
+  z-index:30;
+}
+.header-inner{
+  max-width:1200px;
+  margin:0 auto;
+  padding:12px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  flex-wrap:wrap;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  color:var(--green);
+  font-weight:800;
+  font-size:17px;
+}
+.brand img{
+  width:42px;
+  height:42px;
+  border-radius:8px;
+  object-fit:cover;
+  border:2px solid var(--gold);
+}
+.brand small{display:block;font-size:11px;font-weight:600;color:var(--muted)}
+nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+nav a{
+  text-decoration:none;
+  color:var(--ink);
+  font-size:13px;
+  font-weight:700;
+  padding:8px 11px;
+  border-radius:6px;
+}
+nav a:hover{background:#eef4f1;color:var(--green)}
+.cta-pill{
+  background:var(--green);
+  color:#fff;
+  border:0;
+  border-radius:999px;
+  padding:9px 15px;
+  font-size:13px;
+  font-weight:700;
+  cursor:pointer;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.cta-pill.gold{background:var(--gold);color:#0b1a14}
+.cart-btn{
+  background:var(--navy);
+  color:#fff;
+  border:0;
+  border-radius:999px;
+  padding:9px 14px;
+  font-size:13px;
+  font-weight:700;
+  cursor:pointer;
+}
+.cart-count{
+  background:var(--gold);
+  color:#0b1a14;
+  border-radius:999px;
+  padding:1px 7px;
+  margin-left:4px;
+  font-size:12px;
+}
+
+/* Search & Category Strip */
+.shop-bar{
+  background:#fff;
+  border-bottom:1px solid var(--line);
+  padding:10px 20px;
+}
+.shop-bar-inner{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+.shop-bar input{
+  flex:1 1 260px;
+  padding:10px 14px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  font-size:14px;
+}
+.filter-chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);
+  background:var(--bg);
+  color:var(--ink);
+  padding:7px 12px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:700;
+  cursor:pointer;
+}
+.chip.active,.chip:hover{background:var(--green);color:#fff;border-color:var(--green)}
+
+/* Hero */
+.hero-wrap{max-width:1200px;margin:20px auto;padding:0 20px}
+.hero{
+  background:linear-gradient(115deg,#ffffff 0%,#f3f7f5 56%,#e3efe9 100%);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:34px;
+  display:grid;
+  grid-template-columns:1.15fr 0.85fr;
+  gap:28px;
+  align-items:center;
+  box-shadow:0 10px 28px rgba(11,61,46,0.06);
+}
+.pill-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:#e6f3ec;
+  color:var(--green);
+  font-size:12px;
+  font-weight:700;
+  padding:5px 12px;
+  border-radius:999px;
+  margin-bottom:12px;
+}
+.hero h1{font-size:40px;line-height:1.12;color:var(--navy);margin-bottom:12px}
+.hero h1 span{color:var(--green-2)}
+.hero p{color:var(--muted);font-size:15px;max-width:560px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn-primary{
+  background:var(--green);
+  color:#fff;
+  padding:11px 18px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:700;
+  font-size:14px;
+  border:0;
+  cursor:pointer;
+}
+.btn-wa{
+  background:#fff;
+  color:var(--green);
+  border:1.5px solid var(--green);
+  padding:10px 16px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:700;
+  font-size:14px;
+}
+.trust-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px;
+  margin-top:18px;
+  font-size:12px;
+  font-weight:700;
+  color:var(--navy);
+}
+.hero-media{position:relative}
+.hero-media img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  border-radius:14px;
+  border:2px solid #fff;
+  box-shadow:0 12px 24px rgba(12,35,64,0.14);
+}
+.float-badge{
+  position:absolute;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:8px 12px;
+  font-size:12px;
+  font-weight:700;
+  color:var(--navy);
+  box-shadow:0 8px 18px rgba(0,0,0,0.12);
+}
+.float-badge.top{top:12px;right:12px;border-left:4px solid var(--green)}
+.float-badge.bottom{bottom:12px;left:12px;border-left:4px solid var(--gold)}
+
+/* Dark Feature Strip */
+.strip-wrap{max-width:1200px;margin:0 auto 24px;padding:0 20px}
+.strip{
+  background:var(--navy);
+  color:#fff;
+  border-radius:12px;
+  padding:16px 22px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:14px;
+}
+.strip-item strong{display:block;font-size:14px;color:var(--gold)}
+.strip-item span{font-size:12px;color:#dce5f0}
+
+/* Sections */
+section{max-width:1200px;margin:0 auto 28px;padding:0 20px;scroll-margin-top:120px}
+.sec-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:14px;
+}
+.sec-head h2{font-size:24px;color:var(--navy)}
+.sec-head p{font-size:13px;color:var(--muted)}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(195px,1fr));
+  gap:12px;
+}
+.svc-tile{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition:transform .18s,border-color .18s;
+}
+.svc-tile:hover{transform:translateY(-2px);border-color:var(--green)}
+.svc-tile img{width:100%;height:96px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+.svc-tile h3{font-size:15px;color:var(--navy);margin-bottom:4px}
+.svc-tile p{font-size:12px;color:var(--muted)}
+.svc-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+.svc-price{font-size:12px;font-weight:800;color:var(--green);background:#e7f3ec;padding:4px 9px;border-radius:999px}
+.mini-btn{
+  background:var(--navy);
+  color:#fff;
+  border:0;
+  border-radius:6px;
+  padding:5px 9px;
+  font-size:11px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* Rate Card Table */
+.rate-card{
+  margin-top:14px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow:auto;
+}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f0f4f2;color:var(--navy);font-weight:800}
+tr:last-child td{border-bottom:0}
+
+/* Category Row */
+.cat-row{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:10px;
+  margin-bottom:14px;
+}
+.cat-pill{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:10px;
+  text-align:center;
+  font-size:12px;
+  font-weight:700;
+  color:var(--navy);
+  cursor:pointer;
+}
+.cat-pill img{width:46px;height:46px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 6px}
+
+/* Product Cards */
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(225px,1fr));
+  gap:14px;
+}
+.prod{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:10px;
+}
+.prod img{width:100%;height:145px;object-fit:cover;border-radius:8px;background:#f0f4f2}
+.prod-tag{font-size:11px;font-weight:700;color:var(--green-2)}
+.prod h3{font-size:15px;color:var(--navy)}
+.prod-meta{font-size:12px;color:var(--muted)}
+.price-row{display:flex;align-items:baseline;gap:8px}
+.price{font-size:16px;font-weight:800;color:var(--green)}
+.stock{font-size:11px;color:#1b7a43;font-weight:700}
+.add-btn{
+  width:100%;
+  background:var(--green);
+  color:#fff;
+  border:0;
+  border-radius:8px;
+  padding:9px 12px;
+  font-size:13px;
+  font-weight:700;
+  cursor:pointer;
+}
+.add-btn:hover{background:var(--green-2)}
+
+/* Desk, Downloads & Booking */
+.desk-card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.field{display:flex;flex-direction:column;gap:5px}
+.field label{font-size:12px;font-weight:700;color:var(--navy)}
+.field input,.field select,.field textarea{
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  font-size:14px;
+  background:#fcfdfb;
+}
+.field textarea{min-height:92px;resize:vertical}
+.full{grid-column:1/-1}
+.tpl-box{
+  margin-top:16px;
+  background:var(--cream);
+  border:1px solid #e5d5a3;
+  border-left:4px solid var(--gold);
+  border-radius:10px;
+  padding:14px;
+}
+.tpl-btns,.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;align-items:center}
+.btn-ghost{
+  background:#fff;
+  color:var(--navy);
+  border:1.5px solid var(--navy);
+  border-radius:8px;
+  padding:9px 14px;
+  font-size:13px;
+  font-weight:700;
+  cursor:pointer;
+}
+.doc-log{
+  margin-top:16px;
+  border-top:1px solid var(--line);
+  padding-top:14px;
+}
+.doc-log-list{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.doc-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  background:#f8faf9;
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:10px 12px;
+  font-size:13px;
+}
+.doc-row-actions{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Cart Drawer */
+.drawer-backdrop{
+  position:fixed;inset:0;background:rgba(0,0,0,.45);
+  display:none;justify-content:flex-end;z-index:60;
+}
+.drawer-backdrop.open{display:flex}
+.drawer{
+  width:min(390px,100%);
+  background:#fff;
+  height:100%;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  overflow:auto;
+}
+.drawer-item{
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:10px;
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+  font-size:13px;
+}
+.drawer-item button{background:#fee2e2;color:#991b1b;border:0;border-radius:6px;padding:4px 8px;cursor:pointer;font-weight:700}
+
+/* Receipt Modal & Print Styles */
+.receipt-backdrop{
+  position:fixed;inset:0;background:rgba(0,0,0,.55);
+  display:none;align-items:center;justify-content:center;padding:16px;z-index:80;
+}
+.receipt-backdrop.open{display:flex}
+.receipt-sheet{
+  width:min(360px,100%);
+  background:#fff;
+  color:#111;
+  border-radius:10px;
+  padding:18px;
+  font-family:"Courier New",Courier,monospace;
+  font-size:12px;
+  line-height:1.45;
+  box-shadow:0 18px 40px rgba(0,0,0,.25);
+}
+.rcpt-head{text-align:center;border-bottom:1px dashed #333;padding-bottom:10px;margin-bottom:10px}
+.rcpt-head strong{display:block;font-size:15px;letter-spacing:.5px}
+.rcpt-row{display:flex;justify-content:space-between;gap:8px;margin:4px 0}
+.rcpt-items{border-top:1px dashed #333;border-bottom:1px dashed #333;padding:8px 0;margin:8px 0}
+.rcpt-total{display:flex;justify-content:space-between;font-weight:700;font-size:14px;margin-top:6px}
+.rcpt-foot{text-align:center;border-top:1px dashed #333;padding-top:10px;margin-top:10px;font-size:11px}
+.rcpt-actions{display:flex;gap:8px;margin-top:12px;font-family:Arial,sans-serif}
+.rcpt-actions button{flex:1;padding:9px;border-radius:6px;font-weight:700;cursor:pointer;border:0}
+.rcpt-print{background:var(--green);color:#fff}
+.rcpt-close{background:#e5e7eb;color:#111}
+
+/* Footer Banner + Mobile Bottom Bar */
+.visit-banner{max-width:1200px;margin:0 auto 18px;padding:0 20px}
+.visit-inner{
+  background:linear-gradient(90deg,var(--green),var(--navy));
+  color:#fff;
+  border-radius:14px;
+  padding:22px 26px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:14px;
+}
+footer{background:var(--navy);color:#cbd5e1;text-align:center;padding:18px;font-size:13px}
+footer a{color:var(--gold);text-decoration:none}
+
+.mobile-nav{
+  display:none;
+  position:fixed;
+  bottom:0;left:0;right:0;
+  background:#fff;
+  border-top:1px solid var(--line);
+  z-index:40;
+  grid-template-columns:repeat(4,1fr);
+}
+.mobile-nav a,.mobile-nav button{
+  background:none;border:0;padding:10px 4px;font-size:11px;font-weight:700;
+  color:var(--navy);text-decoration:none;text-align:center;cursor:pointer;
+}
+
+@media print{
+  body.printing-receipt > :not(#receiptBackdrop){display:none!important}
+  body.printing-receipt #receiptBackdrop{display:block!important;position:static;background:none;padding:0}
+  body.printing-receipt .receipt-sheet{width:100%;max-width:80mm;box-shadow:none;padding:0}
+  body.printing-receipt .rcpt-actions{display:none!important}
+  body:not(.printing-receipt) .topbar,
+  body:not(.printing-receipt) header,
+  body:not(.printing-receipt) .shop-bar,
+  body:not(.printing-receipt) .hero-wrap,
+  body:not(.printing-receipt) .strip-wrap,
+  body:not(.printing-receipt) #shop,
+  body:not(.printing-receipt) .tpl-btns,
+  body:not(.printing-receipt) .form-actions,
+  body:not(.printing-receipt) .visit-banner,
+  body:not(.printing-receipt) footer,
+  body:not(.printing-receipt) .mobile-nav,
+  body:not(.printing-receipt) .drawer-backdrop,
+  body:not(.printing-receipt) #receiptBackdrop{display:none!important}
+  body:not(.printing-receipt){background:#fff;padding:0}
+  body:not(.printing-receipt) .desk-card{border:0;padding:0}
+}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding:24px}
+  .hero h1{font-size:30px}
+}
+@media (max-width:680px){
+  nav{display:none}
+  .mobile-nav{display:grid}
+  .topbar-group:last-child{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-group">
+    <span>Kuresoi &amp; Kiptororo, Nakuru County</span>
+    <a href="tel:+254702729048">+254 702 729 048</a>
+    <a href="mailto:info@kgprimegroup.co.ke">info@kgprimegroup.co.ke</a>
+  </div>
+  <div class="topbar-group">
+    <span>Mon–Sat: 8:00 AM – 7:00 PM</span>
+    <a href="../index.html">KG Prime Hub</a>
+  </div>
+</div>
+
+<header>
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <img src="assets/cyber/logo.jpg" alt="Kev E-Cyber Solution logo">
+      <span>KEV CYBER SOLUTION <small>Kuresoi &bull; KG Prime Group Ltd</small></span>
+    </a>
+    <nav>
+      <a href="#services">Cyber &amp; Rates</a>
+      <a href="#shop">Electronics</a>
+      <a href="#repairs">Repairs</a>
+      <a href="#desk">Docs &amp; Booking</a>
+      <a href="#visit">Contact</a>
+    </nav>
+    <div style="display:flex;gap:8px;align-items:center">
+      <button type="button" class="cart-btn" id="openCartBtn">Cart <span class="cart-count" id="cartCount">0</span></button>
+      <a class="cta-pill gold" href="#desk">Get a Quote &rarr;</a>
+    </div>
+  </div>
+</header>
+
+<div class="shop-bar">
+  <div class="shop-bar-inner">
+    <input id="searchInput" type="search" placeholder="Search printing, KRA, JBL speakers, bulbs, switches, cables, screens...">
+    <div class="filter-chips" id="filterChips">
+      <button type="button" class="chip active" data-filter="all">All</button>
+      <button type="button" class="chip" data-filter="audio">Audio &amp; Watches</button>
+      <button type="button" class="chip" data-filter="power">Chargers &amp; Cables</button>
+      <button type="button" class="chip" data-filter="electrical">Bulbs, Switches &amp; Torch</button>
+      <button type="button" class="chip" data-filter="cases">Covers &amp; Protectors</button>
+    </div>
+  </div>
+</div>
+
+<div class="hero-wrap">
+  <div class="hero">
+    <div>
+      <div class="pill-tag">Fair Local Rates &bull; Kuresoi &amp; Nakuru</div>
+      <h1>Cyber Services &amp; <span>Quality Electronics</span></h1>
+      <p>Transparent guide pricing for printing, CVs, eCitizen &amp; KRA portals, land sale/lease templates, phone &amp; electrical accessories, and screen, charging &amp; firmware repairs.</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="#desk">Submit Doc &amp; Download &rarr;</a>
+        <a class="btn-wa" href="https://wa.me/254702729048?text=Hello%20Kev%20E-Cyber%20Solution" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      </div>
+      <div class="trust-row">
+        <span>Upfront Fair Pricing</span>
+        <span>Downloadable Drafts</span>
+        <span>M-Pesa Ready</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/cyber/shop-hq.jpg" alt="Kev E-Cyber Solution storefront and desk">
+      <div class="float-badge top">KRA &bull; eCitizen &bull; NTSA Done</div>
+      <div class="float-badge bottom">Repairs &amp; Accessories In Stock</div>
+    </div>
+  </div>
+</div>
+
+<div class="strip-wrap">
+  <div class="strip">
+    <div class="strip-item"><strong>Printing &amp; Photocopy</strong><span>B&amp;W from KSh 10 &bull; Color from KSh 30</span></div>
+    <div class="strip-item"><strong>Online &amp; Legal Docs</strong><span>eCitizen, KRA, CVs &amp; land sale/lease</span></div>
+    <div class="strip-item"><strong>Hardware &amp; Software</strong><span>Diagnostics from KSh 300</span></div>
+    <div class="strip-item"><strong>M-Pesa Available</strong><span>Pay on order, deposit or pickup</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="sec-head">
+    <h2>Cyber Services &amp; Fair Guide Rates</h2>
+    <p>Tap "Select" to load a service into your booking &amp; download form</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc-tile">
+      <div>
+        <img src="assets/cyber/rim-papers-envelopes.jpg" alt="Printing and typing">
+        <h3>Printing &amp; Photocopy</h3>
+        <p>B&amp;W KSh 10/page, Color KSh 30/page, lamination KSh 50.</p>
+      </div>
+      <div class="svc-foot">
+        <span class="svc-price">From KSh 10</span>
+        <button type="button" class="mini-btn" data-pick="Printing / Photocopy / Lamination|100">Select</button>
+      </div>
+    </div>
+
+    <div class="svc-tile">
+      <div>
+        <img src="assets/cyber/nametag-passports.jpg" alt="Passport photos and nametags">
+        <h3>Passport &amp; IDs</h3>
+        <p>4-pack passport photos, nametags, scanning &amp; PDF prep.</p>
+      </div>
+      <div class="svc-foot">
+        <span class="svc-price">KSh 150</span>
+        <button type="button" class="mini-btn" data-pick="Passport Photos / IDs / Scanning|150">Select</button>
+      </div>
+    </div>
+
+    <div class="svc-tile">
+      <div>
+        <img src="assets/cyber/gov-services.jpg" alt="Government portals">
+        <h3>eCitizen &amp; KRA</h3>
+        <p>Nil/tax returns, PIN updates, Good Conduct &amp; bookings.</p>
+      </div>
+      <div class="svc-foot">
+        <span class="svc-price">From KSh 150</span>
+        <button type="button" class="mini-btn" data-pick="Special Appointment: eCitizen / KRA Session|150">Select</button>
+      </div>
+    </div>
+
+    <div class="svc-tile">
+      <div>
+        <img src="assets/cyber/services.jpg" alt="CVs and graphic design">
+        <h3>CVs &amp; Design</h3>
+        <p>CV creation, applications, posters, flyers &amp; signage.</p>
+      </div>
+      <div class="svc-foot">
+        <span class="svc-price">From KSh 300</span>
+        <button type="button" class="mini-btn" data-pick="Typing / Editing / CV / Application|300">Select</button>
+      </div>
+    </div>
+
+    <div class="svc-tile" id="repairs">
+      <div>
+        <img src="assets/cyber/phone-software.jpg" alt="Screen and software repairs">
+        <h3>Screen &amp; Firmware Fix</h3>
+        <p>Diagnostics, OS flashing, charging port &amp; screen quotes.</p>
+      </div>
+      <div class="svc-foot">
+        <span class="svc-price">From KSh 500</span>
+        <button type="button" class="mini-btn" data-pick="Special Appointment: Firmware / Software Fix|500">Select</button>
+      </div>
+    </div>
+
+    <div class="svc-tile">
+      <div>
+        <img src="assets/cyber/support-team.jpg" alt="Land sale and lease processing">
+        <h3>Land Sale &amp; Lease</h3>
+        <p>Downloadable draft templates, typesetting &amp; print prep.</p>
+      </div>
+      <div class="svc-foot">
+        <span class="svc-price">KSh 500</span>
+        <button type="button" class="mini-btn" data-pick="Extra Service: Land Sale Agreement|500">Select</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="rate-card">
+    <table>
+      <thead>
+        <tr><th>Service / Extra</th><th>Typical Scope</th><th>Fair Guide Rate (KES)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>B&amp;W / Color Printing &amp; Photocopy</td><td>Per A4 page (bulk discounts available)</td><td>10 – 30 / page</td></tr>
+        <tr><td>Lamination &amp; Document Binding</td><td>ID/A4 pouch lamination or binding</td><td>50 – 250</td></tr>
+        <tr><td>CV Writing &amp; Job Application</td><td>Formatting, cover note &amp; submission</td><td>300 – 800</td></tr>
+        <tr><td>Land Sale / Lease Draft &amp; Typeset</td><td>Download template + formatted print copy</td><td>500 – 1,500</td></tr>
+        <tr><td>Firmware Flash / Software Recovery</td><td>Backup check, ROM flash &amp; diagnostics</td><td>500 – 1,500</td></tr>
+        <tr><td>Screen / Charging System Repair</td><td>Labor + part quote after inspection</td><td>300 labor + part</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="sec-head">
+    <h2>Latest Electronics &amp; Accessories in Store</h2>
+    <p>Fair retail guide prices — add items to your order list</p>
+  </div>
+
+  <div class="cat-row">
+    <button type="button" class="cat-pill" data-filter="audio"><img src="assets/cyber/electronic-accessories.jpg" alt="">Audio &amp; Watches</button>
+    <button type="button" class="cat-pill" data-filter="power"><img src="assets/cyber/phone-chargers.jpg" alt="">Chargers &amp; Cables</button>
+    <button type="button" class="cat-pill" data-filter="electrical"><img src="assets/cyber/electronics.jpg" alt="">Bulbs &amp; Switches</button>
+    <button type="button" class="cat-pill" data-filter="cases"><img src="assets/cyber/home.jpg" alt="">Covers &amp; Glass</button>
+  </div>
+
+  <div class="products-grid" id="productsGrid">
+    <article class="prod" data-cat="audio" data-name="jbl bluetooth speaker earpads wired earphones watch sunglasses">
+      <img src="assets/cyber/electronic-accessories.jpg" alt="JBL Bluetooth speaker and audio gear">
+      <span class="prod-tag">AUDIO</span>
+      <h3>JBL Bluetooth Speaker &amp; Earpads</h3>
+      <p class="prod-meta">Portable sound, wired earphones &amp; replacement earpads.</p>
+      <div class="price-row"><span class="price">KSh 1,850</span><span class="stock">In Stock</span></div>
+      <button type="button" class="add-btn" data-add="JBL Bluetooth Speaker & Earpads|1850">Add to Order</button>
+    </article>
+
+    <article class="prod" data-cat="audio" data-name="smart watch wristwatches sunglasses eyewear">
+      <img src="assets/cyber/services.jpg" alt="Watches and sunglasses">
+      <span class="prod-tag">WEARABLES</span>
+      <h3>Watches &amp; UV Sunglasses</h3>
+      <p class="prod-meta">Everyday wristwatches, straps &amp; polarized frames.</p>
+      <div class="price-row"><span class="price">KSh 950</span><span class="stock">In Stock</span></div>
+      <button type="button" class="add-btn" data-add="Watches & UV Sunglasses|950">Add to Order</button>
+    </article>
+
+    <article class="prod" data-cat="power" data-name="fast charger usb cable type-c power bank">
+      <img src="assets/cyber/phone-chargers.jpg" alt="Chargers and USB cables">
+      <span class="prod-tag">POWER</span>
+      <h3>Fast Chargers &amp; Braided USB Cables</h3>
+      <p class="prod-meta">Type-C, Micro-USB, iPhone cables &amp; wall adapters.</p>
+      <div class="price-row"><span class="price">KSh 550</span><span class="stock">In Stock</span></div>
+      <button type="button" class="add-btn" data-add="Fast Chargers & Braided USB Cables|550">Add to Order</button>
+    </article>
+
+    <article class="prod" data-cat="electrical" data-name="bulbs electric switches extensions torch rechargeable">
+      <img src="assets/cyber/electronics.jpg" alt="Bulbs, switches, extensions and torch">
+      <span class="prod-tag">ELECTRICAL</span>
+      <h3>Bulbs, Switches, Extensions &amp; Torch</h3>
+      <p class="prod-meta">LED bulbs, wall switches, multi-plugs &amp; torches.</p>
+      <div class="price-row"><span class="price">KSh 650</span><span class="stock">In Stock</span></div>
+      <button type="button" class="add-btn" data-add="Bulbs, Switches, Extensions & Torch|650">Add to Order</button>
+    </article>
+
+    <article class="prod" data-cat="cases" data-name="phone cover screen protector tempered glass">
+      <img src="assets/cyber/home.jpg" alt="Phone covers and screen protectors">
+      <span class="prod-tag">PROTECTION</span>
+      <h3>Phone Covers &amp; Screen Protectors</h3>
+      <p class="prod-meta">Shockproof cases, privacy glass &amp; camera rings.</p>
+      <div class="price-row"><span class="price">KSh 350</span><span class="stock">In Stock</span></div>
+      <button type="button" class="add-btn" data-add="Phone Covers & Screen Protectors|350">Add to Order</button>
+    </article>
+  </div>
+</section>
+
+<section id="desk">
+  <div class="sec-head">
+    <h2>Document Submission, Downloads &amp; Appointments</h2>
+    <p>Generate &amp; download requested documents, land sale/lease drafts, or receipts anytime</p>
+  </div>
+  <div class="desk-card">
+    <form id="cyberForm">
+      <div class="form-grid">
+        <div class="field"><label for="cName">Your Name</label><input id="cName" required placeholder="e.g. Faith Chepkoech"></div>
+        <div class="field"><label for="cPhone">WhatsApp / Phone</label><input id="cPhone" required placeholder="e.g. 07XX XXX XXX"></div>
+        <div class="field">
+          <label for="cService">Service / Appointment</label>
+          <select id="cService">
+            <option>Printing / Photocopy / Lamination</option>
+            <option>Passport Photos / IDs / Scanning</option>
+            <option>Typing / Editing / CV / Application</option>
+            <option>Graphic Design / Poster / Signage</option>
+            <option>Extra Service: Land Sale Agreement</option>
+            <option>Extra Service: Land Lease Agreement</option>
+            <option>Special Appointment: Screen / Charging Repair</option>
+            <option>Special Appointment: Firmware / Software Fix</option>
+            <option>Special Appointment: eCitizen / KRA Session</option>
+          </select>
+        </div>
+        <div class="field"><label for="cDate">Preferred Date &amp; Time</label><input id="cDate" type="datetime-local"></div>
+        <div class="field"><label for="cFile">Document File (attach in WhatsApp)</label><input id="cFile" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.txt"></div>
+        <div class="field"><label for="cPay">Payment Option</label><select id="cPay"><option>M-Pesa Pay Now</option><option>M-Pesa 50% Deposit</option><option>Pay on Pickup / Completion</option></select></div>
+        <div class="field"><label for="cAmt">Amount (KES)</label><input id="cAmt" type="number" min="0" placeholder="e.g. 500"></div>
+        <div class="field"><label for="cRef">M-Pesa Ref (if paid)</label><input id="cRef" placeholder="e.g. TKL4XXXXXX"></div>
+        <div class="field full"><label for="cNotes">Describe Your Needs / Parcel &amp; Lease Details</label><textarea id="cNotes" placeholder="Pages, color/B&W, land parcel/lease details, phone model & issue..."></textarea></div>
+      </div>
+
+      <div class="tpl-box">
+        <strong>Extra Services — Downloadable Documents (Fill &amp; Send Back):</strong>
+        <div class="tpl-btns">
+          <button type="button" class="btn-ghost" data-dl="sale">Download Land Sale Agreement (.txt)</button>
+          <button type="button" class="btn-ghost" data-dl="lease">Download Land Lease Agreement (.txt)</button>
+          <button type="button" class="btn-ghost" data-dl="slip">Download Job Intake Slip (.txt)</button>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-primary">Save, Download Doc &amp; Open WhatsApp &rarr;</button>
+        <button type="button" class="btn-ghost" id="dlSummary">Download Request Doc (.txt)</button>
+        <button type="button" class="btn-ghost" id="printServiceReceiptBtn">Print Service Receipt</button>
+        <button type="button" class="btn-ghost" id="printDocBtn">Print / Save PDF</button>
+        <span id="deskStatus" style="font-size:13px;font-weight:700;color:var(--green)"></span>
+      </div>
+    </form>
+
+    <div class="doc-log">
+      <strong style="color:var(--navy);font-size:14px">Requested &amp; Processed Documents (Saved in This Browser)</strong>
+      <div class="doc-log-list" id="docLogList"></div>
+    </div>
+  </div>
+</section>
+
+<div class="visit-banner" id="visit">
+  <div class="visit-inner">
+    <div>
+      <h3 style="font-size:20px">Visit Kev E-Cyber Solution in Kuresoi Today!</h3>
+      <p style="font-size:13px;color:#e2ece7">Walk-ins &amp; remote orders welcome &bull; +254 702 729 048</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="cta-pill gold" href="tel:+254702729048">Call Now</a>
+      <a class="cta-pill" href="../index.html">Back to Hub</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  KEV E-CYBER SOLUTION &bull; <a href="../index.html">KG Prime Group Ltd</a> &copy; 2026 &bull; Kuresoi, Nakuru County
+</footer>
+
+<div class="mobile-nav">
+  <a href="#services">Rates</a>
+  <a href="#shop">Shop</a>
+  <button type="button" id="mCartBtn">Cart (<span id="mCartCount">0</span>)</button>
+  <a href="#desk">Docs</a>
+</div>
+
+<div class="drawer-backdrop" id="cartDrawer">
+  <div class="drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h3 style="color:var(--navy)">Your Order List</h3>
+      <button type="button" class="btn-ghost" id="closeCartBtn">Close</button>
+    </div>
+    <div id="cartItems"></div>
+    <div style="margin-top:auto;border-top:1px solid var(--line);padding-top:12px">
+      <p style="font-weight:800;margin-bottom:10px">Total: KSh <span id="cartTotal">0</span></p>
+      <a class="btn-primary" style="display:block;text-align:center" href="#desk" id="applyCartBtn">Send to Booking Form</a>
+      <button type="button" class="btn-ghost" id="printSaleReceiptBtn" style="width:100%;margin-top:8px">Print Sales Receipt</button>
+    </div>
+  </div>
+</div>
+
+<div class="receipt-backdrop" id="receiptBackdrop" aria-hidden="true">
+  <div class="receipt-sheet" id="receiptSheet">
+    <div class="rcpt-head">
+      <strong>KEV E-CYBER SOLUTION</strong>
+      <div>KG Prime Group Ltd &bull; Kuresoi</div>
+      <div>Tel: +254 702 729 048</div>
+      <div id="rcptMeta" style="margin-top:6px"></div>
+    </div>
+    <div id="rcptParty"></div>
+    <div class="rcpt-items" id="rcptItems"></div>
+    <div class="rcpt-total"><span>TOTAL</span><span id="rcptTotal">KSh 0</span></div>
+    <div id="rcptPay" style="margin-top:6px"></div>
+    <div class="rcpt-foot">
+      Thank you for your business.<br>
+      Keep this receipt for pickup &amp; warranty.
+    </div>
+    <div class="rcpt-actions">
+      <button type="button" class="rcpt-print" id="rcptDoPrint">Print Receipt</button>
+      <button type="button" class="rcpt-close" id="rcptClose">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const WA = '254702729048';
+  const STORAGE_KEY = 'kev_cyber_docs_v1';
+  const cart = [];
+  const searchInput = document.getElementById('searchInput');
+  const prods = [...document.querySelectorAll('.prod')];
+  let activeFilter = 'all';
+
+  function applyFilters(){
+    const q = searchInput.value.trim().toLowerCase();
+    prods.forEach(p => {
+      const matchCat = activeFilter === 'all' || p.dataset.cat === activeFilter;
+      const matchText = !q || p.dataset.name.toLowerCase().includes(q) || p.textContent.toLowerCase().includes(q);
+      p.style.display = (matchCat && matchText) ? '' : 'none';
+    });
+  }
+
+  document.querySelectorAll('[data-filter]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeFilter = btn.dataset.filter;
+      document.querySelectorAll('.chip').forEach(c => c.classList.toggle('active', c.dataset.filter === activeFilter));
+      applyFilters();
+      if (btn.classList.contains('cat-pill')) document.getElementById('shop').scrollIntoView();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  document.querySelectorAll('[data-pick]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const [svc, amt] = btn.dataset.pick.split('|');
+      const sel = document.getElementById('cService');
+      const match = [...sel.options].find(o => o.value === svc);
+      if (match) sel.value = svc;
+      document.getElementById('cAmt').value = amt;
+      document.getElementById('desk').scrollIntoView();
+    });
+  });
+
+  function renderCart(){
+    const box = document.getElementById('cartItems');
+    const total = cart.reduce((s,i)=>s+i.price,0);
+    document.getElementById('cartCount').textContent = cart.length;
+    document.getElementById('mCartCount').textContent = cart.length;
+    document.getElementById('cartTotal').textContent = total.toLocaleString();
+    box.innerHTML = cart.length ? cart.map((item,idx)=>`
+      <div class="drawer-item">
+        <div><strong>${item.name}</strong><br>KSh ${item.price.toLocaleString()}</div>
+        <button type="button" data-rm="${idx}">Remove</button>
+      </div>
+    `).join('') : '<p style="color:#64748b;font-size:13px">No items added yet.</p>';
+    box.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.rm,1);renderCart();});
+  }
+
+  document.querySelectorAll('[data-add]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const [name,price]=btn.dataset.add.split('|');
+      cart.push({name,price:+price});
+      renderCart();
+      document.getElementById('cartDrawer').classList.add('open');
+    });
+  });
+
+  const openCart = ()=>document.getElementById('cartDrawer').classList.add('open');
+  const closeCart = ()=>document.getElementById('cartDrawer').classList.remove('open');
+  document.getElementById('openCartBtn').onclick = openCart;
+  document.getElementById('mCartBtn').onclick = openCart;
+  document.getElementById('closeCartBtn').onclick = closeCart;
+  document.getElementById('applyCartBtn').onclick = ()=>{
+    const total = cart.reduce((s,i)=>s+i.price,0);
+    if (total) document.getElementById('cAmt').value = total;
+    closeCart();
+  };
+
+  const DOCS = {
+    sale: 'KEV E-CYBER SOLUTION — LAND SALE AGREEMENT DRAFT\nDate: ________  Seller & ID: ________________  Buyer & ID: ________________\nParcel/Location: ________________________  Price (KES): ____________\nDeposit: ____________  Balance: ____________  Witnesses: ________________',
+    lease: 'KEV E-CYBER SOLUTION — LAND LEASE AGREEMENT DRAFT\nDate: ________  Lessor & ID: ________________  Lessee & ID: ________________\nParcel/Location: ________________________  Period: __________________\nFee (KES): ____________  Use (Farm/Plot): ____________________________',
+    slip: 'KEV E-CYBER SOLUTION — JOB INTAKE SLIP (+254 702 729 048)\nClient: ______________  Phone: ____________  Service: _________________\nAmount (KES): ________  M-Pesa Ref: ________  Slot: ____________________'
+  };
+
+  function dl(name,text){
+    const blob = new Blob([text],{type:'text/plain;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url), 1000);
+  }
+
+  document.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>{
+    const key = b.dataset.dl;
+    const fname = `kev-cyber-${key}.txt`;
+    dl(fname, DOCS[key]);
+    document.getElementById('deskStatus').textContent = `Downloaded ${fname}`;
+  });
+
+  function loadDocs(){
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
+    catch { return []; }
+  }
+  function saveDoc(entry){
+    const list = loadDocs();
+    list.unshift(entry);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(list.slice(0, 25)));
+    renderDocs();
+  }
+  function renderDocs(){
+    const box = document.getElementById('docLogList');
+    const list = loadDocs();
+    if (!list.length){
+      box.innerHTML = '<p style="color:#64748b;font-size:12px">Submitted requests and downloadable copies will appear here.</p>';
+      return;
+    }
+    box.innerHTML = list.map((d,i)=>`
+      <div class="doc-row">
+        <div><strong>${d.id}</strong> &bull; ${d.name} &bull; ${d.service} <span style="color:#52615a">(${d.amount || 'Quote'})</span></div>
+        <div class="doc-row-actions">
+          <button type="button" class="btn-ghost" data-redl="${i}">Download Doc</button>
+          <button type="button" class="btn-ghost" data-rcpt="${i}">Receipt</button>
+        </div>
+      </div>
+    `).join('');
+    box.querySelectorAll('[data-redl]').forEach(b=>{
+      b.onclick=()=>{
+        const item = loadDocs()[+b.dataset.redl];
+        if (item) dl(`${item.id}.txt`, item.content);
+      };
+    });
+  }
+
+  function buildRecord(){
+    const id = 'REQ-' + Date.now().toString().slice(-6);
+    const name = document.getElementById('cName').value.trim() || 'Client';
+    const phone = document.getElementById('cPhone').value.trim() || '-';
+    const service = document.getElementById('cService').value;
+    const items = cart.length ? cart.map(i=>`${i.name} (KSh ${i.price})`).join(', ') : 'None';
+    const file = document.getElementById('cFile').files[0]?.name || 'Attach in WhatsApp';
+    const amount = document.getElementById('cAmt').value ? `KSh ${document.getElementById('cAmt').value}` : 'Guide / Quote';
+    const content = [
+      `*KEV E-CYBER SOLUTION — ${id}*`,
+      `Name: ${name}`,
+      `Phone: ${phone}`,
+      `Service: ${service}`,
+      `Cart Items: ${items}`,
+      `Slot: ${document.getElementById('cDate').value || 'ASAP'}`,
+      `File: ${file}`,
+      `Payment: ${document.getElementById('cPay').value} | ${amount} | Ref: ${document.getElementById('cRef').value || 'Pending'}`,
+      `Notes: ${document.getElementById('cNotes').value || '-'}`
+    ].join('\n');
+    return { id, name, phone, service, amount, content };
+  }
+
+  const backdrop = document.getElementById('receiptBackdrop');
+  function openReceipt({ type, id, name, phone, lines, total, payment, ref }) {
+    const now = new Date().toLocaleString('en-KE', { dateStyle: 'medium', timeStyle: 'short' });
+    document.getElementById('rcptMeta').textContent = `${type} Receipt #${id} | ${now}`;
+    document.getElementById('rcptParty').innerHTML =
+      `<div class="rcpt-row"><span>Client:</span><span>${name || 'Walk-in'}</span></div>` +
+      `<div class="rcpt-row"><span>Phone:</span><span>${phone || '-'}</span></div>`;
+    document.getElementById('rcptItems').innerHTML = lines.length
+      ? lines.map(l => `<div class="rcpt-row"><span>${l.label}</span><span>KSh ${Number(l.amount || 0).toLocaleString()}</span></div>`).join('')
+      : '<div class="rcpt-row"><span>General Service / Quote</span><span>-</span></div>';
+    document.getElementById('rcptTotal').textContent = `KSh ${Number(total || 0).toLocaleString()}`;
+    document.getElementById('rcptPay').innerHTML =
+      `<div class="rcpt-row"><span>Payment:</span><span>${payment || 'M-Pesa'}</span></div>` +
+      `<div class="rcpt-row"><span>Ref:</span><span>${ref || 'Pending'}</span></div>`;
+    backdrop.classList.add('open');
+    backdrop.setAttribute('aria-hidden', 'false');
+  }
+
+  document.getElementById('printSaleReceiptBtn').addEventListener('click', () => {
+    const total = cart.reduce((s, i) => s + i.price, 0);
+    openReceipt({
+      type: 'SALES',
+      id: 'SL-' + Date.now().toString().slice(-6),
+      name: document.getElementById('cName').value.trim() || 'Counter Sale',
+      phone: document.getElementById('cPhone').value.trim(),
+      lines: cart.map(i => ({ label: i.name, amount: i.price })),
+      total,
+      payment: document.getElementById('cPay').value,
+      ref: document.getElementById('cRef').value.trim()
+    });
+  });
+
+  document.getElementById('printServiceReceiptBtn').addEventListener('click', () => {
+    const svc = document.getElementById('cService').value;
+    const amt = Number(document.getElementById('cAmt').value || 0);
+    openReceipt({
+      type: 'SERVICE',
+      id: 'SV-' + Date.now().toString().slice(-6),
+      name: document.getElementById('cName').value.trim() || 'Walk-in Client',
+      phone: document.getElementById('cPhone').value.trim(),
+      lines: [{ label: svc, amount: amt }],
+      total: amt,
+      payment: document.getElementById('cPay').value,
+      ref: document.getElementById('cRef').value.trim()
+    });
+  });
+
+  document.getElementById('rcptDoPrint').addEventListener('click', () => {
+    document.body.classList.add('printing-receipt');
+    window.print();
+    setTimeout(() => document.body.classList.remove('printing-receipt'), 300);
+  });
+
+  document.getElementById('rcptClose').addEventListener('click', () => {
+    backdrop.classList.remove('open');
+    backdrop.setAttribute('aria-hidden', 'true');
+  });
+
+  document.getElementById('docLogList').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-rcpt]');
+    if (!btn) return;
+    const item = loadDocs()[+btn.dataset.rcpt];
+    if (!item) return;
+    const numericAmt = Number(String(item.amount || '').replace(/[^\d]/g, '')) || 0;
+    openReceipt({
+      type: 'SERVICE',
+      id: item.id,
+      name: item.name,
+      phone: item.phone || '-',
+      lines: [{ label: item.service, amount: numericAmt }],
+      total: numericAmt,
+      payment: 'Recorded',
+      ref: '-'
+    });
+  });
+
+  document.getElementById('dlSummary').onclick=()=>{
+    const rec = buildRecord();
+    saveDoc(rec);
+    dl(`${rec.id}.txt`, rec.content);
+    document.getElementById('deskStatus').textContent = `Saved & downloaded ${rec.id}.txt`;
+  };
+
+  document.getElementById('printDocBtn').onclick=()=>window.print();
+
+  document.getElementById('cyberForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const rec = buildRecord();
+    saveDoc(rec);
+    dl(`${rec.id}.txt`, rec.content);
+    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(rec.content)}`,'_blank','noopener,noreferrer');
+    document.getElementById('deskStatus').textContent = `Downloaded ${rec.id}.txt & opened WhatsApp.`;
+  });
+
+  renderDocs();
+})();
+</script>
+</body>
+</html>
